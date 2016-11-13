@@ -1,3 +1,21 @@
+Stats Courses:
+* http://web.stanford.edu/class/stats366/index.html
+
+Machine Learning:
+* https://people.cs.pitt.edu/~milos/courses/cs3750/
+
+Blogs:
+* https://ducquangworks.wordpress.com/2015/04/04/1st-part-pca-svd-and-mds/
+
+Books:
+* http://wesmckinney.com/
+
+People:
+* http://chrisalbon.com/
+
+
+
+
 Math and Theory:
 * http://www.math.uwaterloo.ca/~aghodsib/courses/f10stat946/notes/lec10-11.pdf
 * https://people.cs.pitt.edu/~milos/courses/cs3750/lectures/class9.pdf
