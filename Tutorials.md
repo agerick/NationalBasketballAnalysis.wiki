@@ -22,3 +22,6 @@ Matplotlib:
 
 PCA, SVD, MDS:
 * [Stanford Stats Course - PCA SVD MDS](http://web.stanford.edu/class/stats366/svdmds.html)
+* https://www.quora.com/What-is-an-intuitive-explanation-of-the-relation-between-PCA-and-SVD
+
+
