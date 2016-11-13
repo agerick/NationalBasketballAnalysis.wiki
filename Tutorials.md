@@ -2,19 +2,19 @@
 
 ## General References
 Stats Courses:
-    * http://web.stanford.edu/class/stats366/index.html
+* http://web.stanford.edu/class/stats366/index.html
 
 Machine Learning:
-    * https://people.cs.pitt.edu/~milos/courses/cs3750/
+* https://people.cs.pitt.edu/~milos/courses/cs3750/
 
 Blogs:
-    * https://ducquangworks.wordpress.com/2015/04/04/1st-part-pca-svd-and-mds/
+* https://ducquangworks.wordpress.com/2015/04/04/1st-part-pca-svd-and-mds/
 
 Books:
-    * http://wesmckinney.com/
+* http://wesmckinney.com/
 
 People:
-    * http://chrisalbon.com/
+* http://chrisalbon.com/
 
 ## Tutorials and notes
 
@@ -41,19 +41,19 @@ PCA, SVD, MDS:
 
 ## Most specific References
 
-* Web scraping python
+Web scraping python
 1. http://nyloncalculus.com/2015/09/07/nylon-calculus-101-data-scraping-with-python/
 
-* Some shitty projects others have done
+Some shitty projects others have done
 1. http://shanefenske.github.io/
 
-* NBA data scraping with Python
+NBA data scraping with Python
 1. http://danielfrg.com/blog/2013/04/01/nba-scraping-data/
 2. http://savvastjortjoglou.com/nba-draft-part01-scraping.html
 3. http://savvastjortjoglou.com/nba-shot-sharts.html
 4. http://www.danielforsyth.me/exploring_nba_data_in_python/
 
-* PCA in Python
+PCA in Python
 1. https://districtdatalabs.silvrback.com/principal-component-analysis-with-python
 2. http://sebastianraschka.com/Articles/2014_pca_step_by_step.html
 
