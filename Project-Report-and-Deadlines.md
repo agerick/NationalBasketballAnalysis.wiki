@@ -1,13 +1,11 @@
-From Nick's ClassesV2 post:
-
-"Project progress reports:
+## Progress Report
 
 By Friday, Nov. 18, 5:00 PM, each group should submit a progress report in the dropbox folder of the person of contact.
 - The progress report should detail any relevant progress made by the team, including contributions of each member to this progress.
 - The report is expected to have sufficient information to cover at least 1.5 pages and show enough progress for over a month that will have passed since the project proposals were submitted.
 
 
-Project final reports and presentations:
+## Final Report and Presentation
 
 By Sunday, Dec. 11, 11:59 PM, each group should submit a final report in the dropbox folder of the person of contact.
 - The final report should detail the results of the project, including the analyzed data, applied methods, evaluation procedures, and conclusions.
